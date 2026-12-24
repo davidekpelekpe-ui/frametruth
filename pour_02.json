@@ -1,0 +1,59 @@
+{
+  "schema": "frametruth.clip",
+  "version": "1.0",
+  "synthetic": true,
+  "clip_id": "pour_02",
+  "task": "A bottle is tilted to pour water into a glass.",
+  "fps": 30,
+  "duration_s": 8.0,
+  "tags": [
+    "error"
+  ],
+  "note": "Liquid flows 0.3 s before the bottle starts to tilt. Order and cause both fail at 0.5 s.",
+  "events": [
+    {
+      "id": "e1",
+      "name": "bottle_tilts",
+      "kind": "motion",
+      "start": 0.8,
+      "end": 2.0
+    },
+    {
+      "id": "e2",
+      "name": "liquid_flows",
+      "kind": "state_change",
+      "start": 0.5,
+      "end": 5.0,
+      "caused_by": "e1",
+      "after": [
+        "e1"
+      ]
+    },
+    {
+      "id": "e3",
+      "name": "glass_fills",
+      "kind": "state_change",
+      "start": 2.0,
+      "end": 5.5,
+      "caused_by": "e2",
+      "after": [
+        "e2"
+      ]
+    }
+  ],
+  "end_state": {
+    "description": "glass partly full",
+    "t": 7.0,
+    "plausible": true,
+    "visible": true
+  },
+  "expected": {
+    "first_error_t": 0.5,
+    "first_error_criterion": "event_order",
+    "criteria": {
+      "event_order": "fail",
+      "state_after_cause": "fail",
+      "end_state": "pass"
+    }
+  }
+}

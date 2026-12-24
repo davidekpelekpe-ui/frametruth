@@ -1,0 +1,12 @@
+.env
+.env.*
+*.key
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+out/
+*.mp4
+*.mov
+*.webm
+*.mkv

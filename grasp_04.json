@@ -1,0 +1,57 @@
+{
+  "schema": "frametruth.clip",
+  "version": "1.0",
+  "synthetic": true,
+  "clip_id": "grasp_04",
+  "task": "A robot gripper moves a cup.",
+  "fps": 30,
+  "duration_s": 6.0,
+  "tags": [
+    "tricky",
+    "differs_from_original"
+  ],
+  "note": "The original lifted the cup. This one pushes it along the table. Different, still plausible, so it passes.",
+  "events": [
+    {
+      "id": "e1",
+      "name": "gripper_approaches_cup",
+      "kind": "motion",
+      "start": 0.3,
+      "end": 1.4
+    },
+    {
+      "id": "e2",
+      "name": "finger_pushes_cup",
+      "kind": "contact",
+      "start": 1.4,
+      "end": 2.8
+    },
+    {
+      "id": "e3",
+      "name": "cup_slides_across_table",
+      "kind": "state_change",
+      "start": 1.5,
+      "end": 3.0,
+      "caused_by": "e2",
+      "after": [
+        "e1"
+      ],
+      "sustained": true
+    }
+  ],
+  "end_state": {
+    "description": "cup rests at a new spot",
+    "t": 5.0,
+    "plausible": true,
+    "visible": true
+  },
+  "expected": {
+    "first_error_t": null,
+    "first_error_criterion": null,
+    "criteria": {
+      "event_order": "pass",
+      "state_after_cause": "pass",
+      "end_state": "pass"
+    }
+  }
+}

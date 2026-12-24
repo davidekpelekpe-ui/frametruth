@@ -1,0 +1,57 @@
+{
+  "schema": "frametruth.clip",
+  "version": "1.0",
+  "synthetic": true,
+  "clip_id": "place_01",
+  "task": "A hand puts a mug on a shelf.",
+  "fps": 60,
+  "duration_s": 6.0,
+  "tags": [
+    "baseline"
+  ],
+  "note": "Carry, touch the shelf, release.",
+  "events": [
+    {
+      "id": "e1",
+      "name": "hand_carries_mug",
+      "kind": "motion",
+      "start": 0.2,
+      "end": 2.5
+    },
+    {
+      "id": "e2",
+      "name": "mug_touches_shelf",
+      "kind": "contact",
+      "start": 2.4,
+      "end": 3.0,
+      "after": [
+        "e1"
+      ]
+    },
+    {
+      "id": "e3",
+      "name": "hand_releases_mug",
+      "kind": "motion",
+      "start": 3.0,
+      "end": 3.6,
+      "after": [
+        "e2"
+      ]
+    }
+  ],
+  "end_state": {
+    "description": "mug resting on the shelf",
+    "t": 5.0,
+    "plausible": true,
+    "visible": true
+  },
+  "expected": {
+    "first_error_t": null,
+    "first_error_criterion": null,
+    "criteria": {
+      "event_order": "pass",
+      "state_after_cause": "pass",
+      "end_state": "pass"
+    }
+  }
+}

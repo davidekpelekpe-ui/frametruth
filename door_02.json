@@ -1,0 +1,55 @@
+{
+  "schema": "frametruth.clip",
+  "version": "1.0",
+  "synthetic": true,
+  "clip_id": "door_02",
+  "task": "A hand opens a cabinet door.",
+  "fps": 30,
+  "duration_s": 6.0,
+  "tags": [
+    "error"
+  ],
+  "note": "The door swings 0.4 s before the hand touches the handle.",
+  "events": [
+    {
+      "id": "e1",
+      "name": "hand_reaches_handle",
+      "kind": "motion",
+      "start": 0.4,
+      "end": 1.4
+    },
+    {
+      "id": "e2",
+      "name": "hand_touches_handle",
+      "kind": "contact",
+      "start": 1.4,
+      "end": 3.4
+    },
+    {
+      "id": "e3",
+      "name": "door_swings_open",
+      "kind": "state_change",
+      "start": 1.0,
+      "end": 3.5,
+      "caused_by": "e2",
+      "after": [
+        "e1"
+      ]
+    }
+  ],
+  "end_state": {
+    "description": "door open",
+    "t": 5.5,
+    "plausible": true,
+    "visible": true
+  },
+  "expected": {
+    "first_error_t": 1.0,
+    "first_error_criterion": "state_after_cause",
+    "criteria": {
+      "event_order": "pass",
+      "state_after_cause": "fail",
+      "end_state": "pass"
+    }
+  }
+}

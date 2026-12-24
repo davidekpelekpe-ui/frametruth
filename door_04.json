@@ -1,0 +1,57 @@
+{
+  "schema": "frametruth.clip",
+  "version": "1.0",
+  "synthetic": true,
+  "clip_id": "door_04",
+  "task": "A hand opens a cabinet door.",
+  "fps": 30,
+  "duration_s": 6.0,
+  "tags": [
+    "tricky",
+    "not_visible"
+  ],
+  "note": "The arm hides the handle. Contact cannot be seen, so the cause rule cannot be judged.",
+  "events": [
+    {
+      "id": "e1",
+      "name": "hand_reaches_handle",
+      "kind": "motion",
+      "start": 0.4,
+      "end": 1.4
+    },
+    {
+      "id": "e2",
+      "name": "hand_touches_handle",
+      "kind": "contact",
+      "start": 1.4,
+      "end": 3.4,
+      "visible": false
+    },
+    {
+      "id": "e3",
+      "name": "door_swings_open",
+      "kind": "state_change",
+      "start": 1.7,
+      "end": 3.5,
+      "caused_by": "e2",
+      "after": [
+        "e1"
+      ]
+    }
+  ],
+  "end_state": {
+    "description": "door open",
+    "t": 5.5,
+    "plausible": true,
+    "visible": true
+  },
+  "expected": {
+    "first_error_t": null,
+    "first_error_criterion": null,
+    "criteria": {
+      "event_order": "pass",
+      "state_after_cause": "not_visible",
+      "end_state": "pass"
+    }
+  }
+}

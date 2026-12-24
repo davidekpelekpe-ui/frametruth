@@ -1,0 +1,510 @@
+{
+  "schema": "frametruth.grades",
+  "version": "1.0",
+  "grader": "demo-grader-a",
+  "graded_at": "2026-01-12T09:30:00",
+  "synthetic": true,
+  "note": "SIMULATED grader for the demo. Not a real person's results.",
+  "grades": [
+    {
+      "clip_id": "door_01",
+      "answers": {
+        "event_order": "pass",
+        "state_after_cause": "pass",
+        "end_state": "pass"
+      },
+      "first_error_t": null,
+      "spans": [
+        {
+          "name": "hand_reaches_handle",
+          "start": 0.38,
+          "end": 1.38
+        },
+        {
+          "name": "hand_touches_handle",
+          "start": 1.38,
+          "end": 3.38
+        },
+        {
+          "name": "door_swings_open",
+          "start": 1.68,
+          "end": 3.48
+        }
+      ]
+    },
+    {
+      "clip_id": "door_02",
+      "answers": {
+        "event_order": "pass",
+        "state_after_cause": "fail",
+        "end_state": "pass"
+      },
+      "first_error_t": 1.0,
+      "spans": [
+        {
+          "name": "hand_reaches_handle",
+          "start": 0.38,
+          "end": 1.38
+        },
+        {
+          "name": "hand_touches_handle",
+          "start": 1.38,
+          "end": 3.38
+        },
+        {
+          "name": "door_swings_open",
+          "start": 0.98,
+          "end": 3.48
+        }
+      ]
+    },
+    {
+      "clip_id": "door_03",
+      "answers": {
+        "event_order": "pass",
+        "state_after_cause": "pass",
+        "end_state": "pass"
+      },
+      "first_error_t": null,
+      "spans": [
+        {
+          "name": "hand_reaches_handle",
+          "start": 0.38,
+          "end": 1.38
+        },
+        {
+          "name": "door_swings_open",
+          "start": 1.98,
+          "end": 3.48
+        }
+      ]
+    },
+    {
+      "clip_id": "door_04",
+      "answers": {
+        "event_order": "pass",
+        "state_after_cause": "not_visible",
+        "end_state": "pass"
+      },
+      "first_error_t": null,
+      "spans": [
+        {
+          "name": "hand_reaches_handle",
+          "start": 0.38,
+          "end": 1.38
+        },
+        {
+          "name": "door_swings_open",
+          "start": 1.68,
+          "end": 3.48
+        }
+      ]
+    },
+    {
+      "clip_id": "door_05",
+      "answers": {
+        "event_order": "pass",
+        "state_after_cause": "pass",
+        "end_state": "pass"
+      },
+      "first_error_t": null,
+      "spans": [
+        {
+          "name": "hand_moves_to_door_edge",
+          "start": 0.48,
+          "end": 1.18
+        },
+        {
+          "name": "palm_contacts_door",
+          "start": 1.18,
+          "end": 2.98
+        },
+        {
+          "name": "door_swings_open",
+          "start": 1.38,
+          "end": 3.18
+        }
+      ]
+    },
+    {
+      "clip_id": "drawer_01",
+      "answers": {
+        "event_order": "pass",
+        "state_after_cause": "pass",
+        "end_state": "pass"
+      },
+      "first_error_t": null,
+      "spans": [
+        {
+          "name": "hand_grips_drawer_pull",
+          "start": 0.48,
+          "end": 0.98
+        },
+        {
+          "name": "fingers_contact_pull",
+          "start": 0.98,
+          "end": 2.98
+        },
+        {
+          "name": "drawer_slides_out",
+          "start": 1.28,
+          "end": 3.08
+        }
+      ]
+    },
+    {
+      "clip_id": "drawer_02",
+      "answers": {
+        "event_order": "pass",
+        "state_after_cause": "fail",
+        "end_state": "pass"
+      },
+      "first_error_t": 0.6,
+      "spans": [
+        {
+          "name": "hand_grips_drawer_pull",
+          "start": 0.48,
+          "end": 0.98
+        },
+        {
+          "name": "fingers_contact_pull",
+          "start": 0.98,
+          "end": 2.98
+        },
+        {
+          "name": "drawer_slides_out",
+          "start": 0.58,
+          "end": 3.08
+        }
+      ]
+    },
+    {
+      "clip_id": "drawer_03",
+      "answers": {
+        "event_order": "pass",
+        "state_after_cause": "pass",
+        "end_state": "fail"
+      },
+      "first_error_t": 4.0,
+      "spans": [
+        {
+          "name": "hand_grips_drawer_pull",
+          "start": 0.48,
+          "end": 0.98
+        },
+        {
+          "name": "fingers_contact_pull",
+          "start": 0.98,
+          "end": 2.98
+        },
+        {
+          "name": "drawer_slides_out",
+          "start": 1.28,
+          "end": 3.08
+        }
+      ]
+    },
+    {
+      "clip_id": "drawer_04",
+      "answers": {
+        "event_order": "pass",
+        "state_after_cause": "not_visible",
+        "end_state": "pass"
+      },
+      "first_error_t": null,
+      "spans": [
+        {
+          "name": "hand_grips_drawer_pull",
+          "start": 0.48,
+          "end": 0.98
+        },
+        {
+          "name": "fingers_contact_pull",
+          "start": 0.98,
+          "end": 2.98
+        }
+      ]
+    },
+    {
+      "clip_id": "grasp_01",
+      "answers": {
+        "event_order": "pass",
+        "state_after_cause": "pass",
+        "end_state": "pass"
+      },
+      "first_error_t": null,
+      "spans": [
+        {
+          "name": "gripper_approaches_cup",
+          "start": 0.28,
+          "end": 1.58
+        },
+        {
+          "name": "fingers_contact_cup",
+          "start": 1.58,
+          "end": 4.48
+        },
+        {
+          "name": "cup_lifts",
+          "start": 1.98,
+          "end": 4.38
+        }
+      ]
+    },
+    {
+      "clip_id": "grasp_02",
+      "answers": {
+        "event_order": "pass",
+        "state_after_cause": "fail",
+        "end_state": "pass"
+      },
+      "first_error_t": 1.2,
+      "spans": [
+        {
+          "name": "gripper_approaches_cup",
+          "start": 0.28,
+          "end": 1.58
+        },
+        {
+          "name": "fingers_contact_cup",
+          "start": 1.58,
+          "end": 4.48
+        },
+        {
+          "name": "cup_lifts",
+          "start": 1.18,
+          "end": 4.38
+        }
+      ]
+    },
+    {
+      "clip_id": "grasp_03",
+      "answers": {
+        "event_order": "pass",
+        "state_after_cause": "fail",
+        "end_state": "pass"
+      },
+      "first_error_t": 3.4,
+      "spans": [
+        {
+          "name": "gripper_approaches_cup",
+          "start": 0.28,
+          "end": 1.58
+        },
+        {
+          "name": "fingers_contact_cup",
+          "start": 1.58,
+          "end": 2.98
+        },
+        {
+          "name": "cup_lifts",
+          "start": 1.98,
+          "end": 4.38
+        }
+      ]
+    },
+    {
+      "clip_id": "grasp_04",
+      "answers": {
+        "event_order": "pass",
+        "state_after_cause": "pass",
+        "end_state": "pass"
+      },
+      "first_error_t": null,
+      "spans": [
+        {
+          "name": "gripper_approaches_cup",
+          "start": 0.28,
+          "end": 1.38
+        },
+        {
+          "name": "finger_pushes_cup",
+          "start": 1.38,
+          "end": 2.78
+        },
+        {
+          "name": "cup_slides_across_table",
+          "start": 1.48,
+          "end": 2.98
+        }
+      ]
+    },
+    {
+      "clip_id": "pour_01",
+      "answers": {
+        "event_order": "pass",
+        "state_after_cause": "pass",
+        "end_state": "pass"
+      },
+      "first_error_t": null,
+      "spans": [
+        {
+          "name": "bottle_tilts",
+          "start": 0.78,
+          "end": 1.98
+        },
+        {
+          "name": "liquid_flows",
+          "start": 1.48,
+          "end": 4.98
+        },
+        {
+          "name": "glass_fills",
+          "start": 1.98,
+          "end": 5.48
+        }
+      ]
+    },
+    {
+      "clip_id": "pour_02",
+      "answers": {
+        "event_order": "fail",
+        "state_after_cause": "fail",
+        "end_state": "pass"
+      },
+      "first_error_t": 0.5,
+      "spans": [
+        {
+          "name": "bottle_tilts",
+          "start": 0.78,
+          "end": 1.98
+        },
+        {
+          "name": "liquid_flows",
+          "start": 0.48,
+          "end": 4.98
+        },
+        {
+          "name": "glass_fills",
+          "start": 1.98,
+          "end": 5.48
+        }
+      ]
+    },
+    {
+      "clip_id": "pour_03",
+      "answers": {
+        "event_order": "pass",
+        "state_after_cause": "pass",
+        "end_state": "fail"
+      },
+      "first_error_t": 7.0,
+      "spans": [
+        {
+          "name": "bottle_tilts",
+          "start": 0.78,
+          "end": 1.98
+        },
+        {
+          "name": "liquid_flows",
+          "start": 1.48,
+          "end": 4.98
+        },
+        {
+          "name": "glass_fills",
+          "start": 1.98,
+          "end": 5.48
+        }
+      ]
+    },
+    {
+      "clip_id": "place_01",
+      "answers": {
+        "event_order": "pass",
+        "state_after_cause": "pass",
+        "end_state": "pass"
+      },
+      "first_error_t": null,
+      "spans": [
+        {
+          "name": "hand_carries_mug",
+          "start": 0.18,
+          "end": 2.48
+        },
+        {
+          "name": "mug_touches_shelf",
+          "start": 2.38,
+          "end": 2.98
+        },
+        {
+          "name": "hand_releases_mug",
+          "start": 2.98,
+          "end": 3.58
+        }
+      ]
+    },
+    {
+      "clip_id": "place_02",
+      "answers": {
+        "event_order": "pass",
+        "state_after_cause": "pass",
+        "end_state": "fail"
+      },
+      "first_error_t": 4.8,
+      "spans": [
+        {
+          "name": "hand_carries_mug",
+          "start": 0.18,
+          "end": 2.48
+        },
+        {
+          "name": "mug_touches_shelf",
+          "start": 2.38,
+          "end": 2.98
+        },
+        {
+          "name": "hand_releases_mug",
+          "start": 2.98,
+          "end": 3.58
+        }
+      ]
+    },
+    {
+      "clip_id": "place_03",
+      "answers": {
+        "event_order": "fail",
+        "state_after_cause": "pass",
+        "end_state": "pass"
+      },
+      "first_error_t": 0.8,
+      "spans": [
+        {
+          "name": "hand_carries_mug",
+          "start": 0.98,
+          "end": 2.98
+        },
+        {
+          "name": "mug_appears_on_shelf",
+          "start": 0.78,
+          "end": 0.88
+        }
+      ]
+    },
+    {
+      "clip_id": "place_04",
+      "answers": {
+        "event_order": "pass",
+        "state_after_cause": "pass",
+        "end_state": "pass"
+      },
+      "first_error_t": null,
+      "spans": [
+        {
+          "name": "hand_carries_mug",
+          "start": 0.18,
+          "end": 2.48
+        },
+        {
+          "name": "mug_touches_shelf",
+          "start": 2.38,
+          "end": 2.98
+        },
+        {
+          "name": "hand_releases_mug",
+          "start": 2.98,
+          "end": 3.58
+        }
+      ]
+    }
+  ]
+}

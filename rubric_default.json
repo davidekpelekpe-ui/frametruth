@@ -1,0 +1,25 @@
+{
+  "schema": "frametruth.rubric",
+  "version": "1.0",
+  "name": "Hands and everyday objects",
+  "criteria": [
+    {
+      "id": "event_order",
+      "label": "Events happen in a plausible order",
+      "weight": 2,
+      "check": "order"
+    },
+    {
+      "id": "state_after_cause",
+      "label": "Objects move or change state only after their visible cause (contact, tilt)",
+      "weight": 3,
+      "check": "cause"
+    },
+    {
+      "id": "end_state",
+      "label": "The clip ends in a reasonable state",
+      "weight": 2,
+      "check": "end_state"
+    }
+  ]
+}

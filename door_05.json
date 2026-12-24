@@ -1,0 +1,56 @@
+{
+  "schema": "frametruth.clip",
+  "version": "1.0",
+  "synthetic": true,
+  "clip_id": "door_05",
+  "task": "A hand opens a cabinet door.",
+  "fps": 30,
+  "duration_s": 6.0,
+  "tags": [
+    "tricky",
+    "differs_from_original"
+  ],
+  "note": "The original opened the door by the handle. This continuation pushes the edge with a palm. Different, still plausible, so it passes.",
+  "events": [
+    {
+      "id": "e1",
+      "name": "hand_moves_to_door_edge",
+      "kind": "motion",
+      "start": 0.5,
+      "end": 1.2
+    },
+    {
+      "id": "e2",
+      "name": "palm_contacts_door",
+      "kind": "contact",
+      "start": 1.2,
+      "end": 3.0
+    },
+    {
+      "id": "e3",
+      "name": "door_swings_open",
+      "kind": "state_change",
+      "start": 1.4,
+      "end": 3.2,
+      "caused_by": "e2",
+      "after": [
+        "e1"
+      ]
+    }
+  ],
+  "end_state": {
+    "description": "door open",
+    "t": 5.5,
+    "plausible": true,
+    "visible": true
+  },
+  "expected": {
+    "first_error_t": null,
+    "first_error_criterion": null,
+    "criteria": {
+      "event_order": "pass",
+      "state_after_cause": "pass",
+      "end_state": "pass"
+    }
+  }
+}

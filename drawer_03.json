@@ -1,0 +1,55 @@
+{
+  "schema": "frametruth.clip",
+  "version": "1.0",
+  "synthetic": true,
+  "clip_id": "drawer_03",
+  "task": "A hand pulls a drawer open.",
+  "fps": 24,
+  "duration_s": 5.0,
+  "tags": [
+    "error"
+  ],
+  "note": "The drawer ends up passing through the cabinet wall.",
+  "events": [
+    {
+      "id": "e1",
+      "name": "hand_grips_drawer_pull",
+      "kind": "motion",
+      "start": 0.5,
+      "end": 1.0
+    },
+    {
+      "id": "e2",
+      "name": "fingers_contact_pull",
+      "kind": "contact",
+      "start": 1.0,
+      "end": 3.0
+    },
+    {
+      "id": "e3",
+      "name": "drawer_slides_out",
+      "kind": "state_change",
+      "start": 1.3,
+      "end": 3.1,
+      "caused_by": "e2",
+      "after": [
+        "e1"
+      ]
+    }
+  ],
+  "end_state": {
+    "description": "drawer passes through the cabinet wall",
+    "t": 4.0,
+    "plausible": false,
+    "visible": true
+  },
+  "expected": {
+    "first_error_t": 4.0,
+    "first_error_criterion": "end_state",
+    "criteria": {
+      "event_order": "pass",
+      "state_after_cause": "pass",
+      "end_state": "fail"
+    }
+  }
+}

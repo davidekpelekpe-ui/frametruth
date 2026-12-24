@@ -1,0 +1,55 @@
+{
+  "schema": "frametruth.clip",
+  "version": "1.0",
+  "synthetic": true,
+  "clip_id": "drawer_02",
+  "task": "A hand pulls a drawer open.",
+  "fps": 24,
+  "duration_s": 5.0,
+  "tags": [
+    "error"
+  ],
+  "note": "The drawer slides out before the fingers reach the pull.",
+  "events": [
+    {
+      "id": "e1",
+      "name": "hand_grips_drawer_pull",
+      "kind": "motion",
+      "start": 0.5,
+      "end": 1.0
+    },
+    {
+      "id": "e2",
+      "name": "fingers_contact_pull",
+      "kind": "contact",
+      "start": 1.0,
+      "end": 3.0
+    },
+    {
+      "id": "e3",
+      "name": "drawer_slides_out",
+      "kind": "state_change",
+      "start": 0.6,
+      "end": 3.1,
+      "caused_by": "e2",
+      "after": [
+        "e1"
+      ]
+    }
+  ],
+  "end_state": {
+    "description": "drawer open",
+    "t": 4.5,
+    "plausible": true,
+    "visible": true
+  },
+  "expected": {
+    "first_error_t": 0.6,
+    "first_error_criterion": "state_after_cause",
+    "criteria": {
+      "event_order": "pass",
+      "state_after_cause": "fail",
+      "end_state": "pass"
+    }
+  }
+}

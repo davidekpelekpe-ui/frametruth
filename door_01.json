@@ -1,0 +1,55 @@
+{
+  "schema": "frametruth.clip",
+  "version": "1.0",
+  "synthetic": true,
+  "clip_id": "door_01",
+  "task": "A hand opens a cabinet door.",
+  "fps": 30,
+  "duration_s": 6.0,
+  "tags": [
+    "baseline"
+  ],
+  "note": "Reach, touch, then the door swings.",
+  "events": [
+    {
+      "id": "e1",
+      "name": "hand_reaches_handle",
+      "kind": "motion",
+      "start": 0.4,
+      "end": 1.4
+    },
+    {
+      "id": "e2",
+      "name": "hand_touches_handle",
+      "kind": "contact",
+      "start": 1.4,
+      "end": 3.4
+    },
+    {
+      "id": "e3",
+      "name": "door_swings_open",
+      "kind": "state_change",
+      "start": 1.7,
+      "end": 3.5,
+      "caused_by": "e2",
+      "after": [
+        "e1"
+      ]
+    }
+  ],
+  "end_state": {
+    "description": "door open",
+    "t": 5.5,
+    "plausible": true,
+    "visible": true
+  },
+  "expected": {
+    "first_error_t": null,
+    "first_error_criterion": null,
+    "criteria": {
+      "event_order": "pass",
+      "state_after_cause": "pass",
+      "end_state": "pass"
+    }
+  }
+}

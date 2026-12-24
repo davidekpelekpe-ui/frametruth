@@ -1,0 +1,136 @@
+{
+  "schema": "dicesky.annotation-project",
+  "schema_version": "2.1",
+  "exported_at": "2026-12-24T12:00:00.000Z",
+  "project": {
+    "id": "demo",
+    "name": "Synthetic demo: door",
+    "type": "mixed",
+    "status": "In progress"
+  },
+  "fps": 30,
+  "labels": {
+    "video": [
+      "action",
+      "contact",
+      "object moves",
+      "physical error",
+      "other"
+    ]
+  },
+  "tracks": [
+    {
+      "id": "tv1",
+      "modality": "video",
+      "name": "Actions",
+      "color": 0,
+      "order": 0,
+      "hidden": false,
+      "locked": false
+    },
+    {
+      "id": "tv2",
+      "modality": "video",
+      "name": "Objects",
+      "color": 1,
+      "order": 1,
+      "hidden": false,
+      "locked": false
+    }
+  ],
+  "rubric": {
+    "name": "Physical plausibility (video)",
+    "version": 1,
+    "script": "# Rubric script. One rule per line.\nrubric \"Physical plausibility (video)\"\npass 70\n"
+  },
+  "annotations": [
+    {
+      "id": "s1",
+      "modality": "video",
+      "media_id": "m_video",
+      "track_id": "tv1",
+      "label": "hand_reaches_handle",
+      "object_id": "",
+      "attributes": {},
+      "attributes_text": "",
+      "notes": "",
+      "evidence": "",
+      "status": "draft",
+      "type": "temporal_segment",
+      "start_s": 0.43,
+      "end_s": 1.43,
+      "start_frame": 13,
+      "end_frame": 43
+    },
+    {
+      "id": "s2",
+      "modality": "video",
+      "media_id": "m_video",
+      "track_id": "tv1",
+      "label": "hand_touches_handle",
+      "object_id": "",
+      "attributes": {},
+      "attributes_text": "",
+      "notes": "",
+      "evidence": "",
+      "status": "draft",
+      "type": "temporal_segment",
+      "start_s": 1.43,
+      "end_s": 3.43,
+      "start_frame": 43,
+      "end_frame": 103
+    },
+    {
+      "id": "s3",
+      "modality": "video",
+      "media_id": "m_video",
+      "track_id": "tv2",
+      "label": "door_swings_open",
+      "object_id": "",
+      "attributes": {},
+      "attributes_text": "",
+      "notes": "",
+      "evidence": "",
+      "status": "draft",
+      "type": "temporal_segment",
+      "start_s": 1.73,
+      "end_s": 3.53,
+      "start_frame": 52,
+      "end_frame": 106
+    },
+    {
+      "id": "f1",
+      "modality": "video",
+      "media_id": "m_video",
+      "track_id": null,
+      "label": "object moves",
+      "object_id": "door",
+      "attributes": {},
+      "attributes_text": "",
+      "notes": "",
+      "evidence": "",
+      "status": "draft",
+      "frame": 60,
+      "time_s": 2.0,
+      "type": "frame_box",
+      "x": 0.55,
+      "y": 0.15,
+      "width": 0.3,
+      "height": 0.6
+    }
+  ],
+  "audit": [],
+  "reviews": [],
+  "notes": [],
+  "adjudications": [],
+  "validation": {
+    "errors": 0,
+    "warnings": 0,
+    "valid": true
+  },
+  "counts": {
+    "annotations": 4,
+    "frame_shapes": 1,
+    "video_segments": 3
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "schema": "frametruth.clip",
+  "version": "1.0",
+  "synthetic": true,
+  "clip_id": "place_04",
+  "task": "A hand puts a mug on a shelf.",
+  "fps": 60,
+  "duration_s": 6.0,
+  "tags": [
+    "tricky",
+    "not_visible"
+  ],
+  "note": "The shelf is out of frame at the end, so the end state cannot be judged.",
+  "events": [
+    {
+      "id": "e1",
+      "name": "hand_carries_mug",
+      "kind": "motion",
+      "start": 0.2,
+      "end": 2.5
+    },
+    {
+      "id": "e2",
+      "name": "mug_touches_shelf",
+      "kind": "contact",
+      "start": 2.4,
+      "end": 3.0,
+      "after": [
+        "e1"
+      ]
+    },
+    {
+      "id": "e3",
+      "name": "hand_releases_mug",
+      "kind": "motion",
+      "start": 3.0,
+      "end": 3.6,
+      "after": [
+        "e2"
+      ]
+    }
+  ],
+  "end_state": {
+    "description": "shelf not in view",
+    "t": 5.0,
+    "plausible": true,
+    "visible": false
+  },
+  "expected": {
+    "first_error_t": null,
+    "first_error_criterion": null,
+    "criteria": {
+      "event_order": "pass",
+      "state_after_cause": "pass",
+      "end_state": "not_visible"
+    }
+  }
+}
